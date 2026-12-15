@@ -290,3 +290,18 @@ main:focus { outline: none; }
 .nowrap { white-space: nowrap; }
 
 .hero__sub { margin: 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.5rem, 1rem + 1.6vw, 2.25rem); line-height: 1.15; color: var(--gold); }
+
+/* handwritten copy */
+.own{max-width:64ch}
+.own>*+*{margin-top:1rem}
+.own ul{padding-left:1.2rem;list-style:disc}
+.own+.shots,.own+figure{margin-top:2rem}
+
+/* tighter spacing */
+.section,.co-hero{padding-block:var(--space-6)}
+.hero{min-height:0;padding-block:var(--space-6)}
+.section-head{margin-bottom:var(--space-5)}
+.own+.shots,.own+figure{margin-top:var(--space-5)}
+.cp-founder{gap:var(--space-6)}
+.site-footer{padding:var(--space-5) 0}
+@media (min-width:720px){.section,.co-hero{padding-block:2.5rem}.hero{min-height:0;padding-block:var(--space-7)}}
